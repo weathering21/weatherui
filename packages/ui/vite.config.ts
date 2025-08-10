@@ -22,7 +22,7 @@ export default defineConfig({
       entry: resolve(__dirname, 'src/index.ts'),
       name: 'MyUIRepo',
       fileName: 'ui',
-      formats: ['es', 'umd'] // 👈 明确指定构建输出的格式
+      formats: ['es'] // 👈 明确指定构建输出的格式
     },
     rollupOptions: {
       external: ['vue'],
